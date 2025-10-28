@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content:center;
+            align-items: center;
+           background-image: url(allimages/shining\ background.jpeg);
+           background-position: center;
+           background-repeat: no repeat;
+           background-size: cover;
+        }
+        .gallery{
+               display: flex;
+               align-items: center;
+               justify-content: center;
+               flex-direction: row;
+               align-content: space-evenly;
+               flex-wrap: wrap;
+               height:2000px;
+               padding:20px;
+               gap: 30px;
+               width: 1000px;
+               background-image:url(allimages/flight2.jpeg);
+              background-position: center;
+           background-repeat: no repeat;
+           background-size: cover;
+               border: 10px solid brown;
+               box-shadow: 0px 0px 20px whitesmoke;
+            }
+        img{
+            width:300px;
+            height: 300px;
+            border-radius: 15px;
+            transition-property: all;
+            transition-duration: 1s;
+            transition-timing-function:ease-in-out;
+            transition-delay: 0s;
+            box-shadow: 0px 0px 20px rgb(15, 21, 21);
+        }
+        #firstset:hover{
+            box-shadow:0px 0px 30px black;
+            transform: perspective(300px) rotateX(7deg)  scale(1.2);
+        }
+         #secondset:hover{
+            box-shadow:0px 0px 30px black;
+            transform: rotate(3deg) scale(1.5);
+        }
+        h1{
+            font-size: 60px;
+            font-weight: bold;
+            color:rgb(24, 23, 23);
+            text-align: center;
+            text-shadow: 0px 0px 28px rgb(5, 199, 243);
+            transition-property: all;
+            transition-duration: 2s;
+        }
+        h1:hover{
+             text-decoration-line: underline;
+        }
+    </style>
+</head>
+<body>
+         <h1>🌍 My Travel Gallery ✈</h1>
+         <div class="gallery">
+            <img src="allimages/Beach.webp" alt="beach pic" id="firstset">
+            <img src="allimages/city.jpg" alt="city" id="firstset">
+            <img src="allimages/Forest.jpg" alt="forest pic"id="firstset" >
+            <img src="allimages/Mountains.webp" alt="mountains pic" id="secondset">
+            <img src="allimages/tirumala.jpeg" alt="tirumala entrance" id="secondset">
+            <img src="allimages/Golkonda.jpeg" alt="Golkonda fort" id="secondset"> 
+            <img src="allimages/Glassbridge.jpeg" alt="glass bridge" id="secondset">
+            <img src="allimages/kailasgiri.jpeg" alt="kailasigri" id="secondset">
+            <img src="allimages/ropeway.jpeg" alt="ropeway" id="secondset"> 
+            <img src="allimages/tribal mueseum.jpeg" alt="mountains pic" id="secondset">
+            <img src="allimages/simhachalam.jpeg" alt="simhachalam" id="secondset">
+            <img src="allimages/vizag beach.jpeg" alt="vizag beach road" id="secondset"> 
+         </div>  
+</body>
+</html>
